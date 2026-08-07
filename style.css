@@ -1,0 +1,10 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: #000; /* Fondo negro */
+    overflow: hidden; /* Evita que aparezcan barras de scroll */
+}
+
+canvas {
+    display: block;
+}
